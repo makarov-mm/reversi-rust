@@ -6,7 +6,7 @@ rust-version = "1.85"
 description = "3D Reversi"
 authors = ["Mykhailo Makarov"]
 license = "MIT"
-repository = "https://github.com/makarov-mm"
+repository = "https://github.com/makarov-mm/reversi-rust"
 
 [dependencies]
 arboard = { version = "3", default-features = false }
